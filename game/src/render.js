@@ -146,7 +146,7 @@ function tray(ctx, s) {
   const size = 84;
   const totalW = Math.max(tiles.length, 5) * (size + 10) - 10;
   let x = W / 2 - totalW / 2;
-  if (!tiles.length) {
+  if (!tiles.length && !s.popups.length) {
     ctx.fillStyle = 'rgba(255,217,160,0.4)';
     ctx.font = 'italic 24px Georgia, serif';
     ctx.textAlign = 'center';

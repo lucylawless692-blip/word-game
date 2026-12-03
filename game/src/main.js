@@ -102,12 +102,12 @@ function buildShot(name) {
     s.heat = 0.62;
     s.now = 16;
     s.score = 145;
-    s.roundWords = [{ word: 'FLAME', points: 80, ember: true }, { word: 'HOT', points: 18, ember: false }];
+    s.roundWords = [{ word: 'FLAME', points: 60, ember: true }, { word: 'HOT', points: 6, ember: false }];
     if (name === 'play') {
       for (let i = 0; i < 5; i++) chooseTile(s, s.rack[i]);
     } else {
-      s.popups.push({ text: 'FORGE +120 🔥×2', x: 600, y: 300, born: s.now, big: true });
-      s.forged = [...s.roundWords, { word: 'FORGE', points: 120, ember: true }];
+      s.popups.push({ text: 'FORGE +54 🔥×2', x: 600, y: 300, born: s.now, big: true });
+      s.forged = [...s.roundWords, { word: 'FORGE', points: 54, ember: true }];
     }
     refreshPreview();
     return;
@@ -118,12 +118,12 @@ function buildShot(name) {
     s.slagCount = 6;
     s.forged = [
       { word: 'QUENCHED', points: 276, ember: true },
-      { word: 'FORGE', points: 120, ember: true },
-      { word: 'FLAME', points: 80, ember: true },
-      { word: 'QUENCH', points: 96, ember: false },
-      { word: 'ANVIL', points: 55, ember: false },
-      { word: 'EMBER', points: 48, ember: false },
-      { word: 'HOT', points: 18, ember: false },
+      { word: 'FORGE', points: 54, ember: true },
+      { word: 'FLAME', points: 60, ember: true },
+      { word: 'QUENCH', points: 80, ember: false },
+      { word: 'ANVIL', points: 24, ember: false },
+      { word: 'EMBER', points: 27, ember: false },
+      { word: 'HOT', points: 6, ember: false },
     ];
     s.bestWord = s.forged[0];
   }
